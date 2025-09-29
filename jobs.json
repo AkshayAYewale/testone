@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Civil Engineer",
+    "organization": "Department of Public Works",
+    "type": "Recruitment",
+    "location": "Maharashtra",
+    "deadline": "2025-10-15",
+    "apply_url": "https://example.com/notify/1",
+    "description": "Senior civil engineer for infrastructure projects."
+  },
+  {
+    "id": 2,
+    "title": "Assistant Tax Officer",
+    "organization": "Department of Revenue",
+    "type": "Exam",
+    "location": "All India",
+    "deadline": "2025-09-30",
+    "apply_url": "https://example.com/notify/2",
+    "description": "Assistant tax officer cadre recruitment by merit."
+  },
+  {
+    "id": 3,
+    "title": "Junior Clerk",
+    "organization": "State Bank",
+    "type": "Walk-in",
+    "location": "Delhi",
+    "deadline": "2025-11-05",
+    "apply_url": "https://example.com/notify/3",
+    "description": "Junior clerk walk-in interview."
+  }
+]

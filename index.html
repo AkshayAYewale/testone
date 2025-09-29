@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Government Job Notification</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Stay informed about upcoming government recruitment notifications. Fast, minimal and mobile friendly."/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="20" height="2" rx="1" fill="#2b6cb0"/>
+            <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" stroke="#2b6cb0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 18V12M12 18V12M16 18V12" stroke="#2b6cb0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="site-title">Government Job Notification</h1>
+          <p class="site-tag">Fast. Simple. Reliable updates for aspirants.</p>
+        </div>
+      </div>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#latest">Latest</a>
+        <a href="#subscribe">Subscribe</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Find government recruitments &amp; apply on time</h2>
+      <p class="lead">Search notifications, filter by type and deadline, and subscribe for alerts.</p>
+
+      <div class="search-row">
+        <input id="searchInput" placeholder="Search jobs, departments, location or exam..." aria-label="Search jobs" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="filters">
+        <select id="filterType" aria-label="Filter by type">
+          <option value="">All Types</option>
+          <option>Exam</option>
+          <option>Walk-in</option>
+          <option>Result</option>
+          <option>Recruitment</option>
+        </select>
+        <select id="filterState" aria-label="Filter by state">
+          <option value="">All States</option>
+          <option>Maharashtra</option>
+          <option>All India</option>
+          <option>Karnataka</option>
+          <option>Delhi</option>
+        </select>
+        <button id="clearFilters">Clear</button>
+      </div>
+    </section>
+
+    <section id="latest" class="latest">
+      <h3>Latest Job Notifications</h3>
+      <div id="jobsList" class="jobs-list" aria-live="polite">
+        <!-- Job cards populated by JS -->
+      </div>
+      <div id="noresults" class="no-results" hidden>No notifications match your query.</div>
+    </section>
+
+    <section id="subscribe" class="subscribe">
+      <h3>Subscribe for email alerts</h3>
+      <p>Get notified when new jobs match your interests.</p>
+      <form id="subscribeForm">
+        <input type="email" id="email" placeholder="you@example.com" required aria-label="Email address"/>
+        <select id="subFilter" aria-label="Subscribe filter">
+          <option value="">All notifications</option>
+          <option value="Exam">Exam</option>
+          <option value="Recruitment">Recruitment</option>
+          <option value="Result">Result</option>
+        </select>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="small">Currently subscription uses your mail client (mailto). For production, integrate a server/API or service (Mailchimp, SendGrid, Firebase).</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Contact</h3>
+      <p>If you want updates or have feedback, email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© Government Job Notification — Minimal prototype</p>
+      <p class="small">Built for speed, accessibility and clarity.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
